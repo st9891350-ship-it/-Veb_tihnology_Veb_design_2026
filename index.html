@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тортики & Тістечка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Тортики <span class="amp">&amp;</span> Тістечка</h1>
+  </header>
+
+  <div class="page">
+    <main class="main">
+      <!-- Перемикачі фільтра  -->
+      <input type="radio" name="filter" id="f-all" checked hidden>
+      <input type="radio" name="filter" id="f-pie" hidden>
+      <input type="radio" name="filter" id="f-cake" hidden>
+      <input type="radio" name="filter" id="f-roll" hidden>
+      <input type="radio" name="filter" id="f-cheesecake" hidden>
+      <input type="radio" name="filter" id="f-pastry" hidden>
+
+      <!-- Панель фільтрів для мобільного та планшета -->
+      <nav class="filters filters-top" aria-label="Фільтр виробів">
+        <label for="f-pie">Пиріг</label>
+        <label for="f-pastry">Тістечко</label>
+        <label for="f-roll">Рулет</label>
+        <label for="f-cake">Торт</label>
+        <label for="f-cheesecake">Сирник</label>
+        <label for="f-all">Скинути фільтр</label>
+      </nav>
+
+      <!-- Картки виробів -->
+      <section class="cards">
+        <article class="card item-cake">
+          <div class="card-top">
+            <img src="image/1.jpg" alt="Торт Сметанковий">
+            <p class="title">Торт: <strong>Сметанковий</strong></p>
+          </div>
+          <p class="kcal">Калорії у порції 265 кКал</p>
+        </article>
+
+        <article class="card item-pastry">
+          <div class="card-top">
+            <img src="image/2.jpg" alt="Тістечко Мафін">
+            <p class="title">Тістечко: <strong>Мафін</strong></p>
+          </div>
+          <p class="kcal">Калорії у порції 305 кКал</p>
+        </article>
+
+        <article class="card item-cheesecake">
+          <div class="card-top">
+            <img src="image/3.webp" alt="Сирники Три ягоди">
+            <p class="title">Сирники: <strong>Три ягоди</strong></p>
+          </div>
+          <p class="kcal">Калорії у порції 450 кКал</p>
+        </article>
+
+        <article class="card item-cake">
+          <div class="card-top">
+            <img src="image/4.png" alt="Торт Смачний">
+            <p class="title">Торт: <strong>Смачний</strong></p>
+          </div>
+          <p class="kcal">Калорії у порції 523 кКал</p>
+        </article>
+
+        <article class="card item-roll">
+          <div class="card-top">
+            <img src="image/5.jpeg" alt="Рулет Святковий">
+            <p class="title">Рулет: <strong>Святковий</strong></p>
+          </div>
+          <p class="kcal">Калорії у порції 380 кКал</p>
+        </article>
+
+        <article class="card item-pie">
+          <div class="card-top">
+            <img src="image/6.jpg" alt="Пиріг Свято у бабусі">
+            <p class="title">Пиріг: <strong>Свято у бабусі</strong></p>
+          </div>
+          <p class="kcal">Калорії у порції 298 кКал</p>
+        </article>
+
+        <article class="card item-cake">
+          <div class="card-top">
+            <img src="image/7.jpg" alt="Торт Ведмедик">
+            <p class="title">Торт: <strong>Ведмедик</strong></p>
+          </div>
+          <p class="kcal">Калорії у порції 600 кКал</p>
+        </article>
+
+        <article class="card item-pastry">
+          <div class="card-top">
+            <img src="image/8.png" alt="Тістечко Живі квіти">
+            <p class="title">Тістечко: <strong>Живі квіти</strong></p>
+          </div>
+          <p class="kcal">Калорії у порції 438 кКал</p>
+        </article>
+
+        <article class="card item-pastry">
+          <div class="card-top">
+            <img src="image/9.jpg" alt="Тістечко Лимонне з маком">
+            <p class="title">Тістечко: <strong>Лимонне з маком</strong></p>
+          </div>
+          <p class="kcal">Калорії у порції 348 кКал</p>
+        </article>
+      </section>
+    </main>
+
+    <!-- Бокова панель для десктопа (макет калорій + фільтр) -->
+    <aside class="sidebar">
+      <div class="kcal-box">
+        <p class="kcal-title">Калорії у порції</p>
+        <input type="range" min="0" max="700" value="400" aria-label="Калорії у порції">
+        <p class="kcal-range">Від 0 до 400 кКал</p>
+      </div>
+
+      <nav class="filters filters-side" aria-label="Фільтр видів">
+        <label for="f-pie">Пиріг</label>
+        <label for="f-roll">Рулет</label>
+        <label for="f-cheesecake">Сирники</label>
+        <label for="f-pastry">Тістечко</label>
+        <label for="f-cake">Торт</label>
+        <label for="f-all">Скинути фільтр</label>
+      </nav>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <div class="contacts">
+      <p>Контакти:</p>
+      <a href="mailto:tortik@smakota.ua">tortik@smakota.ua</a>
+    </div>
+  </footer>
+</body>
+</html>
